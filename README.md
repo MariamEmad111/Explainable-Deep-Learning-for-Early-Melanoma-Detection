@@ -1,4 +1,4 @@
-<img width="1044" height="583" alt="preprocessing" src="https://github.com/user-attachments/assets/3bb83dd7-6d9f-42ca-9b17-33e932ff2902" /># 🩺 Explainable Deep Learning for Early Melanoma Detection Using Dermoscopic Images
+# 🩺 Explainable Deep Learning for Early Melanoma Detection Using Dermoscopic Images
 
 ##  Overview
 
